@@ -15,9 +15,9 @@
       <img src="https://raw.githubusercontent.com/Parbindersran/NetFlow-Releases/main/assets/app-icon.png" width="76" height="76" alt="NetFlow Icon" />
     </td>
     <td>
-      <strong>NetFlow (Latest: <code>v0.5.2</code>)</strong><br/>
+      <strong>NetFlow (Latest: <code>v0.5.3</code>)</strong><br/>
       Always-on live speed monitoring, customizable floating Picture-in-Picture speed pill, Dynamic Island &amp; Lock Screen Live Activities, Live Speed Stopwatch with Laps, 7 graph styles, and 100% on-device Wi-Fi &amp; Cellular usage tracking.<br/><br/>
-      <a href="https://github.com/Parbindersran/NetFlow-Releases/releases/download/v0.5.2/NetFlow-v0.5.2.ipa"><strong>⬇️ Download NetFlow-v0.5.2.ipa</strong></a> ·
+      <a href="https://github.com/Parbindersran/NetFlow-Releases/releases/download/v0.5.3/NetFlow-v0.5.3.ipa"><strong>⬇️ Download NetFlow-v0.5.3.ipa</strong></a> ·
       <a href="https://parbindersran.github.io/NetFlow-Releases/"><strong>🌐 Release Web Page</strong></a> ·
       <a href="https://github.com/Parbindersran/NetFlow-Releases"><strong>📦 Install Guide &amp; Releases</strong></a>
     </td>
