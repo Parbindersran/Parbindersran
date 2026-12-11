@@ -1,13 +1,13 @@
 <div align="center">
   <h1>Hi, I'm Parbinder Singh Sran (@Parbindersran)</h1>
-  <p>iOS App Developer · Focused on clean native SwiftUI utilities &amp; privacy-first on-device tools</p>
+  <p>Mobile App Developer (iOS SwiftUI &amp; Android Kotlin) · Focused on clean native utilities &amp; privacy-first on-device tools</p>
 </div>
 
 ---
 
-### 📱 Featured App — **NetFlow for iOS**
+### 📱 Featured App — **NetFlow (iOS &amp; Android)**
 
-> **Live Internet Speed Monitor, Floating PiP Pill, Dynamic Island Live Activity & On-Device Data Usage Tracker**
+> **Live Internet Speed Monitor, Floating Overlay Pill, Status Bar &amp; Dynamic Island Indicator, &amp; On-Device Data Usage Tracker**
 
 <table>
   <tr>
@@ -15,16 +15,16 @@
       <img src="https://raw.githubusercontent.com/Parbindersran/NetFlow-Releases/main/assets/app-icon.png" width="76" height="76" alt="NetFlow Icon" />
     </td>
     <td>
-      <strong>NetFlow (Latest: <code>v0.5.3</code>)</strong><br/>
-      Always-on live speed monitoring, customizable floating Picture-in-Picture speed pill, Dynamic Island &amp; Lock Screen Live Activities, Live Speed Stopwatch with Laps, 7 graph styles, and 100% on-device Wi-Fi &amp; Cellular usage tracking.<br/><br/>
-      <a href="https://github.com/Parbindersran/NetFlow-Releases/releases/download/v0.5.3/NetFlow-v0.5.3.ipa"><strong>⬇️ Download NetFlow-v0.5.3.ipa</strong></a> ·
-      <a href="https://parbindersran.github.io/NetFlow-Releases/"><strong>🌐 Release Web Page</strong></a> ·
-      <a href="https://github.com/Parbindersran/NetFlow-Releases"><strong>📦 Install Guide &amp; Releases</strong></a>
+      <strong>NetFlow (Android <code>v0.5.4</code> · iOS <code>v0.5.3</code>)</strong><br/>
+      Always-on live speed monitoring, customizable floating overlay pill (Android 6–28 sp / iOS PiP), 24/7 status-bar monitor &amp; Dynamic Island Live Activities, Live Speed Stopwatch with Laps, 7 graph styles, 10 languages, and 100% on-device Wi-Fi &amp; Mobile usage tracking.<br/><br/>
+      <a href="https://github.com/Parbindersran/NetFlow-Releases/releases/download/v0.5.4-android/NetFlow-Android-v0.5.4.apk"><strong>🤖 Download Android APK (v0.5.4)</strong></a> ·
+      <a href="https://github.com/Parbindersran/NetFlow-Releases/releases/download/v0.5.3/NetFlow-v0.5.3.ipa"><strong>🍎 Download iOS IPA (v0.5.3)</strong></a> ·
+      <a href="https://parbindersran.github.io/NetFlow-Releases/"><strong>🌐 Release Web Page</strong></a>
     </td>
   </tr>
 </table>
 
-#### AltStore / SideStore Source URL
+#### AltStore / SideStore Source URL (iOS)
 Paste this URL in **AltStore** or **SideStore** (`Sources → +`) to install and get updates:
 ```text
 https://raw.githubusercontent.com/Parbindersran/NetFlow-Releases/main/apps.json
@@ -33,5 +33,5 @@ https://raw.githubusercontent.com/Parbindersran/NetFlow-Releases/main/apps.json
 ---
 
 ### 🔗 Public Repositories
-- [**NetFlow-Releases**](https://github.com/Parbindersran/NetFlow-Releases) — Official iOS IPA downloads, AltStore/SideStore `apps.json` feed, and release notes for NetFlow.
+- [**NetFlow-Releases**](https://github.com/Parbindersran/NetFlow-Releases) — Official Android APK &amp; iOS IPA downloads, AltStore/SideStore `apps.json` feed, and release notes for NetFlow.
 - [**Apps**](https://github.com/Parbindersran/Apps) — Personal app distribution feed.
