@@ -17,19 +17,18 @@
     <td>
       <strong>DownMergr Pro (iOS / iPadOS <code>v1.0.0</code> &amp; Android Phase 2)</strong><br/>
       Simultaneous Wi-Fi + Mobile Data Boost merging (with optional <em>I Have Unlimited MB Data</em> skip-prompt toggle), true background media &amp; <code>.m3u8</code> downloading, BitTorrent + Magnet seeding, Shield Content Blocker browser, dedicated 5-style Music &amp; gesture HUD Video Player, Zip/7z/RAR Archive Manager, Wi-Fi File Server, Liquid Glass + OLED Black UI, 8 selectable App Icons (4 Normal + 4 Dark), Dynamic Island, and 100% on-device privacy.<br/><br/>
-      <a href="https://github.com/Parbindersran/DownMergrPro-Releases/releases">
+      <a href="https://parbindersran.github.io/DownMergrPro-Releases/">
         <img src="https://img.shields.io/github/downloads/Parbindersran/DownMergrPro-Releases/total?style=flat-square&color=06B6D4&label=Total%20Downloads" alt="DownMergr Pro Downloads" />
       </a>
-      <a href="https://github.com/Parbindersran/DownMergrPro-Releases/releases">
-        <img src="https://img.shields.io/badge/iOS%20%2F%20iPadOS-v1.0.0%20(.ipa)-0EA5E9?style=flat-square" alt="iOS v1.0.0" />
+      <a href="https://parbindersran.github.io/DownMergrPro-Releases/">
+        <img src="https://img.shields.io/badge/iOS%20%2F%20iPadOS-v1.0.0-0EA5E9?style=flat-square" alt="iOS v1.0.0" />
       </a>
       <a href="https://github.com/Parbindersran/DownMergrPro-Releases/stargazers">
         <img src="https://img.shields.io/github/stars/Parbindersran/DownMergrPro-Releases?style=flat-square&color=F59E0B&label=Stars" alt="DownMergr Pro Stars" />
       </a><br/><br/>
-      <a href="https://github.com/Parbindersran/DownMergrPro-Releases/releases"><strong>🍎 iOS IPA Releases</strong></a> ·
-      <a href="https://parbindersran.github.io/DownMergrPro-Releases/"><strong>🌐 Release Web Page</strong></a> ·
+      <a href="https://parbindersran.github.io/DownMergrPro-Releases/"><strong>🌐 Open App Page &amp; Downloads</strong></a> ·
       <a href="https://parbindersran.github.io/DownMergrPro-Releases/feedback.html"><strong>💬 Bugs &amp; Ideas</strong></a> ·
-      <a href="https://raw.githubusercontent.com/Parbindersran/DownMergrPro-Releases/main/apps.json"><strong>⚡ AltStore Source</strong></a>
+      <a href="https://github.com/Parbindersran/DownMergrPro-Releases/stargazers"><strong>⭐ Star on GitHub</strong></a>
     </td>
   </tr>
 </table>
@@ -50,22 +49,21 @@
     <td>
       <strong>NetFlow (iOS &amp; Android <code>v1.0.0</code>)</strong><br/>
       Liquid Glass live speed monitoring, Status Bar live speed icon &amp; Dynamic Island, customizable floating overlay pill (iOS 5.2:1 Minimal PiP / Android 6–28 sp), Notification Screen widget, Wi-Fi vs Mobile Scorecard, Quiet Hours &amp; Watchdog, 7 graph styles, 10 languages, and 100% on-device usage tracking.<br/><br/>
-      <a href="https://github.com/Parbindersran/NetFlow-Releases/releases">
+      <a href="https://parbindersran.github.io/NetFlow-Releases/">
         <img src="https://img.shields.io/github/downloads/Parbindersran/NetFlow-Releases/total?style=flat-square&color=06B6D4&label=Total%20Downloads" alt="Total Downloads" />
       </a>
-      <a href="https://github.com/Parbindersran/NetFlow-Releases/releases/tag/v1.0.0">
+      <a href="https://parbindersran.github.io/NetFlow-Releases/">
         <img src="https://img.shields.io/github/downloads/Parbindersran/NetFlow-Releases/v1.0.0/total?style=flat-square&color=0EA5E9&label=iOS%20v1.0.0" alt="iOS v1.0.0 Downloads" />
       </a>
-      <a href="https://github.com/Parbindersran/NetFlow-Releases/releases/tag/v1.0.0-android">
+      <a href="https://parbindersran.github.io/NetFlow-Releases/">
         <img src="https://img.shields.io/github/downloads/Parbindersran/NetFlow-Releases/v1.0.0-android/total?style=flat-square&color=10B981&label=Android%20v1.0.0" alt="Android v1.0.0 Downloads" />
       </a>
       <a href="https://github.com/Parbindersran/NetFlow-Releases/stargazers">
         <img src="https://img.shields.io/github/stars/Parbindersran/NetFlow-Releases?style=flat-square&color=F59E0B&label=Stars" alt="Stars" />
       </a><br/><br/>
-      <a href="https://github.com/Parbindersran/NetFlow-Releases/releases/download/v1.0.0/NetFlow-v1.0.0.ipa"><strong>🍎 Download iOS IPA (v1.0.0)</strong></a> ·
-      <a href="https://github.com/Parbindersran/NetFlow-Releases/releases/download/v1.0.0-android/NetFlow-Android-v1.0.0.apk"><strong>🤖 Download Android APK (v1.0.0)</strong></a> ·
-      <a href="https://parbindersran.github.io/NetFlow-Releases/"><strong>🌐 Release Web Page</strong></a> ·
-      <a href="https://parbindersran.github.io/NetFlow-Releases/feedback.html"><strong>💬 Bugs &amp; Ideas</strong></a>
+      <a href="https://parbindersran.github.io/NetFlow-Releases/"><strong>🌐 Open App Page &amp; Downloads</strong></a> ·
+      <a href="https://parbindersran.github.io/NetFlow-Releases/feedback.html"><strong>💬 Bugs &amp; Ideas</strong></a> ·
+      <a href="https://github.com/Parbindersran/NetFlow-Releases/stargazers"><strong>⭐ Star on GitHub</strong></a>
     </td>
   </tr>
 </table>
@@ -88,23 +86,17 @@
 
 | Platform | Version | Live Downloads |
 | --- | --- | --- |
-| Android | [`v1.0.0`](https://github.com/Parbindersran/NetFlow-Releases/releases/tag/v1.0.0-android) | ![Android v1.0.0](https://img.shields.io/github/downloads/Parbindersran/NetFlow-Releases/v1.0.0-android/total?style=flat-square&color=10B981&label=Downloads) |
-| iOS | [`v1.0.0`](https://github.com/Parbindersran/NetFlow-Releases/releases/tag/v1.0.0) | ![iOS v1.0.0](https://img.shields.io/github/downloads/Parbindersran/NetFlow-Releases/v1.0.0/total?style=flat-square&color=0EA5E9&label=Downloads) |
-| Android | [`v0.5.4`](https://github.com/Parbindersran/NetFlow-Releases/releases/tag/v0.5.4-android) | ![Android v0.5.4](https://img.shields.io/github/downloads/Parbindersran/NetFlow-Releases/v0.5.4-android/total?style=flat-square&color=64748B&label=Downloads) |
-| iOS | [`v0.5.3`](https://github.com/Parbindersran/NetFlow-Releases/releases/tag/v0.5.3) | ![iOS v0.5.3](https://img.shields.io/github/downloads/Parbindersran/NetFlow-Releases/v0.5.3/total?style=flat-square&color=64748B&label=Downloads) |
-| iOS | [`v0.5.2`](https://github.com/Parbindersran/NetFlow-Releases/releases/tag/v0.5.2) | ![iOS v0.5.2](https://img.shields.io/github/downloads/Parbindersran/NetFlow-Releases/v0.5.2/total?style=flat-square&color=64748B&label=Downloads) |
+| Android | [`v1.0.0`](https://parbindersran.github.io/NetFlow-Releases/) | ![Android v1.0.0](https://img.shields.io/github/downloads/Parbindersran/NetFlow-Releases/v1.0.0-android/total?style=flat-square&color=10B981&label=Downloads) |
+| iOS | [`v1.0.0`](https://parbindersran.github.io/NetFlow-Releases/) | ![iOS v1.0.0](https://img.shields.io/github/downloads/Parbindersran/NetFlow-Releases/v1.0.0/total?style=flat-square&color=0EA5E9&label=Downloads) |
+| Android | [`v0.5.4`](https://parbindersran.github.io/NetFlow-Releases/) | ![Android v0.5.4](https://img.shields.io/github/downloads/Parbindersran/NetFlow-Releases/v0.5.4-android/total?style=flat-square&color=64748B&label=Downloads) |
+| iOS | [`v0.5.3`](https://parbindersran.github.io/NetFlow-Releases/) | ![iOS v0.5.3](https://img.shields.io/github/downloads/Parbindersran/NetFlow-Releases/v0.5.3/total?style=flat-square&color=64748B&label=Downloads) |
+| iOS | [`v0.5.2`](https://parbindersran.github.io/NetFlow-Releases/) | ![iOS v0.5.2](https://img.shields.io/github/downloads/Parbindersran/NetFlow-Releases/v0.5.2/total?style=flat-square&color=64748B&label=Downloads) |
 
 </details>
 
-#### AltStore / SideStore Source URL (iOS)
-Paste this URL in **AltStore** or **SideStore** (`Sources → +`) to install and get updates:
-```text
-https://raw.githubusercontent.com/Parbindersran/NetFlow-Releases/main/apps.json
-```
-
 ---
 
-### 🔗 Public Repositories
-- [**DownMergrPro-Releases**](https://github.com/Parbindersran/DownMergrPro-Releases) — Official iOS/iPadOS `.ipa` &amp; Android `.apk` releases, GitHub Pages portal, AltStore/SideStore `apps.json` feed, and community feedback for DownMergr Pro.
-- [**NetFlow-Releases**](https://github.com/Parbindersran/NetFlow-Releases) — Official Android APK &amp; iOS IPA downloads, AltStore/SideStore `apps.json` feed, and release notes for NetFlow.
+### 🔗 App Pages &amp; Public Repositories
+- [**DownMergr Pro App Page**](https://parbindersran.github.io/DownMergrPro-Releases/) ([Repo](https://github.com/Parbindersran/DownMergrPro-Releases)) — Official portal for iOS/iPadOS `.ipa` &amp; Android `.apk` downloads, AltStore/SideStore source, and community feedback.
+- [**NetFlow App Page**](https://parbindersran.github.io/NetFlow-Releases/) ([Repo](https://github.com/Parbindersran/NetFlow-Releases)) — Official portal for Android `.apk` &amp; iOS `.ipa` downloads, AltStore/SideStore source, and release notes.
 - [**Apps**](https://github.com/Parbindersran/Apps) — Personal app distribution feed.
