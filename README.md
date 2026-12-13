@@ -31,10 +31,13 @@
       </a><br/><br/>
       <a href="https://github.com/Parbindersran/NetFlow-Releases/releases/download/v1.0.0/NetFlow-v1.0.0.ipa"><strong>🍎 Download iOS IPA (v1.0.0)</strong></a> ·
       <a href="https://github.com/Parbindersran/NetFlow-Releases/releases/download/v1.0.0-android/NetFlow-Android-v1.0.0.apk"><strong>🤖 Download Android APK (v1.0.0)</strong></a> ·
-      <a href="https://parbindersran.github.io/NetFlow-Releases/"><strong>🌐 Release Web Page</strong></a>
+      <a href="https://parbindersran.github.io/NetFlow-Releases/"><strong>🌐 Release Web Page</strong></a> ·
+      <a href="https://parbindersran.github.io/NetFlow-Releases/feedback.html"><strong>💬 Bugs &amp; Ideas</strong></a>
     </td>
   </tr>
 </table>
+
+> 🙏 *If NetFlow helped monitor your internet or save mobile data, a humble ⭐ [**Star on NetFlow-Releases**](https://github.com/Parbindersran/NetFlow-Releases/stargazers) means a lot and helps more iOS &amp; Android users discover it. Have a bug, question, or idea? [**Share feedback here**](https://parbindersran.github.io/NetFlow-Releases/feedback.html).*
 
 #### 📸 App Preview &amp; Per-Version Downloads
 
