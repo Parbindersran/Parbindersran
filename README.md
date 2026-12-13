@@ -15,10 +15,10 @@
       <img src="https://raw.githubusercontent.com/Parbindersran/NetFlow-Releases/main/assets/app-icon.png" width="76" height="76" alt="NetFlow Icon" />
     </td>
     <td>
-      <strong>NetFlow (iOS <code>v1.0.0</code> · Android <code>v0.5.4</code>)</strong><br/>
-      Liquid Glass live speed monitoring, customizable floating overlay pill (iOS 5.2:1 Minimal PiP / Android 6–28 sp), Notification Screen widget, Dynamic Island &amp; Status-Bar monitors, Live Speed Stopwatch with Laps, 7 graph styles, 10 languages, and 100% on-device Wi-Fi &amp; Mobile usage tracking.<br/><br/>
+      <strong>NetFlow (iOS &amp; Android <code>v1.0.0</code>)</strong><br/>
+      Liquid Glass live speed monitoring, Status Bar live speed icon &amp; Dynamic Island, customizable floating overlay pill (iOS 5.2:1 Minimal PiP / Android 6–28 sp), Notification Screen widget, Wi-Fi vs Mobile Scorecard, Quiet Hours &amp; Watchdog, 7 graph styles, 10 languages, and 100% on-device usage tracking.<br/><br/>
       <a href="https://github.com/Parbindersran/NetFlow-Releases/releases/download/v1.0.0/NetFlow-v1.0.0.ipa"><strong>🍎 Download iOS IPA (v1.0.0)</strong></a> ·
-      <a href="https://github.com/Parbindersran/NetFlow-Releases/releases/download/v0.5.4-android/NetFlow-Android-v0.5.4.apk"><strong>🤖 Download Android APK (v0.5.4)</strong></a> ·
+      <a href="https://github.com/Parbindersran/NetFlow-Releases/releases/download/v1.0.0-android/NetFlow-Android-v1.0.0.apk"><strong>🤖 Download Android APK (v1.0.0)</strong></a> ·
       <a href="https://parbindersran.github.io/NetFlow-Releases/"><strong>🌐 Release Web Page</strong></a>
     </td>
   </tr>
