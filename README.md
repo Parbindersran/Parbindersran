@@ -5,6 +5,39 @@
 
 ---
 
+### 📱 Featured App — **DownMergr Pro (iOS, iPadOS &amp; Android)**
+
+> **Dual-Route Wi-Fi + Cellular Boost Downloader (8–256 Threads), Background Media &amp; <code>.m3u8</code> Merger, BitTorrent Client, Shield Browser &amp; All-Format Media Player**
+
+<table>
+  <tr>
+    <td width="96" align="center">
+      <img src="https://raw.githubusercontent.com/Parbindersran/DownMergrPro-Releases/main/assets/app-icon.png" width="76" height="76" alt="DownMergr Pro Icon" />
+    </td>
+    <td>
+      <strong>DownMergr Pro (iOS / iPadOS <code>v1.0.0</code> &amp; Android Phase 2)</strong><br/>
+      Simultaneous Wi-Fi + Mobile Data Boost merging (with optional <em>I Have Unlimited MB Data</em> skip-prompt toggle), true background media &amp; <code>.m3u8</code> downloading, BitTorrent + Magnet seeding, Shield Content Blocker browser, dedicated 5-style Music &amp; gesture HUD Video Player, Zip/7z/RAR Archive Manager, Wi-Fi File Server, Liquid Glass + OLED Black UI, 8 selectable App Icons (4 Normal + 4 Dark), Dynamic Island, and 100% on-device privacy.<br/><br/>
+      <a href="https://github.com/Parbindersran/DownMergrPro-Releases/releases">
+        <img src="https://img.shields.io/github/downloads/Parbindersran/DownMergrPro-Releases/total?style=flat-square&color=06B6D4&label=Total%20Downloads" alt="DownMergr Pro Downloads" />
+      </a>
+      <a href="https://github.com/Parbindersran/DownMergrPro-Releases/releases">
+        <img src="https://img.shields.io/badge/iOS%20%2F%20iPadOS-v1.0.0%20(.ipa)-0EA5E9?style=flat-square" alt="iOS v1.0.0" />
+      </a>
+      <a href="https://github.com/Parbindersran/DownMergrPro-Releases/stargazers">
+        <img src="https://img.shields.io/github/stars/Parbindersran/DownMergrPro-Releases?style=flat-square&color=F59E0B&label=Stars" alt="DownMergr Pro Stars" />
+      </a><br/><br/>
+      <a href="https://github.com/Parbindersran/DownMergrPro-Releases/releases"><strong>🍎 iOS IPA Releases</strong></a> ·
+      <a href="https://parbindersran.github.io/DownMergrPro-Releases/"><strong>🌐 Release Web Page</strong></a> ·
+      <a href="https://parbindersran.github.io/DownMergrPro-Releases/feedback.html"><strong>💬 Bugs &amp; Ideas</strong></a> ·
+      <a href="https://raw.githubusercontent.com/Parbindersran/DownMergrPro-Releases/main/apps.json"><strong>⚡ AltStore Source</strong></a>
+    </td>
+  </tr>
+</table>
+
+> 🙏 *If DownMergr Pro speeds up your downloads or media workflows, a humble ⭐ [**Star on DownMergrPro-Releases**](https://github.com/Parbindersran/DownMergrPro-Releases/stargazers) means a lot. Have a bug, question, or idea? [**Share feedback here**](https://parbindersran.github.io/DownMergrPro-Releases/feedback.html).*
+
+---
+
 ### 📱 Featured App — **NetFlow (iOS &amp; Android)**
 
 > **Live Internet Speed Monitor, Floating Overlay Pill, Status Bar &amp; Dynamic Island Indicator, &amp; On-Device Data Usage Tracker**
@@ -72,5 +105,6 @@ https://raw.githubusercontent.com/Parbindersran/NetFlow-Releases/main/apps.json
 ---
 
 ### 🔗 Public Repositories
+- [**DownMergrPro-Releases**](https://github.com/Parbindersran/DownMergrPro-Releases) — Official iOS/iPadOS `.ipa` &amp; Android `.apk` releases, GitHub Pages portal, AltStore/SideStore `apps.json` feed, and community feedback for DownMergr Pro.
 - [**NetFlow-Releases**](https://github.com/Parbindersran/NetFlow-Releases) — Official Android APK &amp; iOS IPA downloads, AltStore/SideStore `apps.json` feed, and release notes for NetFlow.
 - [**Apps**](https://github.com/Parbindersran/Apps) — Personal app distribution feed.
