@@ -17,12 +17,48 @@
     <td>
       <strong>NetFlow (iOS &amp; Android <code>v1.0.0</code>)</strong><br/>
       Liquid Glass live speed monitoring, Status Bar live speed icon &amp; Dynamic Island, customizable floating overlay pill (iOS 5.2:1 Minimal PiP / Android 6–28 sp), Notification Screen widget, Wi-Fi vs Mobile Scorecard, Quiet Hours &amp; Watchdog, 7 graph styles, 10 languages, and 100% on-device usage tracking.<br/><br/>
+      <a href="https://github.com/Parbindersran/NetFlow-Releases/releases">
+        <img src="https://img.shields.io/github/downloads/Parbindersran/NetFlow-Releases/total?style=flat-square&color=06B6D4&label=Total%20Downloads" alt="Total Downloads" />
+      </a>
+      <a href="https://github.com/Parbindersran/NetFlow-Releases/releases/tag/v1.0.0">
+        <img src="https://img.shields.io/github/downloads/Parbindersran/NetFlow-Releases/v1.0.0/total?style=flat-square&color=0EA5E9&label=iOS%20v1.0.0" alt="iOS v1.0.0 Downloads" />
+      </a>
+      <a href="https://github.com/Parbindersran/NetFlow-Releases/releases/tag/v1.0.0-android">
+        <img src="https://img.shields.io/github/downloads/Parbindersran/NetFlow-Releases/v1.0.0-android/total?style=flat-square&color=10B981&label=Android%20v1.0.0" alt="Android v1.0.0 Downloads" />
+      </a>
+      <a href="https://github.com/Parbindersran/NetFlow-Releases/stargazers">
+        <img src="https://img.shields.io/github/stars/Parbindersran/NetFlow-Releases?style=flat-square&color=F59E0B&label=Stars" alt="Stars" />
+      </a><br/><br/>
       <a href="https://github.com/Parbindersran/NetFlow-Releases/releases/download/v1.0.0/NetFlow-v1.0.0.ipa"><strong>🍎 Download iOS IPA (v1.0.0)</strong></a> ·
       <a href="https://github.com/Parbindersran/NetFlow-Releases/releases/download/v1.0.0-android/NetFlow-Android-v1.0.0.apk"><strong>🤖 Download Android APK (v1.0.0)</strong></a> ·
       <a href="https://parbindersran.github.io/NetFlow-Releases/"><strong>🌐 Release Web Page</strong></a>
     </td>
   </tr>
 </table>
+
+#### 📸 App Preview &amp; Per-Version Downloads
+
+<table>
+  <tr>
+    <td align="center" width="25%"><img src="https://raw.githubusercontent.com/Parbindersran/NetFlow-Releases/main/assets/screenshots/screen-home-live.png" width="180" alt="Home & Live Speed" /><br/><sub>Home &amp; Live Speed</sub></td>
+    <td align="center" width="25%"><img src="https://raw.githubusercontent.com/Parbindersran/NetFlow-Releases/main/assets/screenshots/screen-usage-scorecard.png" width="180" alt="Usage & Scorecard" /><br/><sub>Usage &amp; Scorecard</sub></td>
+    <td align="center" width="25%"><img src="https://raw.githubusercontent.com/Parbindersran/NetFlow-Releases/main/assets/screenshots/screen-overlays-widgets.png" width="180" alt="Status Bar & Overlays" /><br/><sub>Status Bar, Island &amp; Pill</sub></td>
+    <td align="center" width="25%"><img src="https://raw.githubusercontent.com/Parbindersran/NetFlow-Releases/main/assets/screenshots/screen-settings-glass.png" width="180" alt="Settings" /><br/><sub>Settings &amp; 10 Languages</sub></td>
+  </tr>
+</table>
+
+<details>
+<summary><strong>📊 All Version Download Counts</strong></summary>
+
+| Platform | Version | Live Downloads |
+| --- | --- | --- |
+| Android | [`v1.0.0`](https://github.com/Parbindersran/NetFlow-Releases/releases/tag/v1.0.0-android) | ![Android v1.0.0](https://img.shields.io/github/downloads/Parbindersran/NetFlow-Releases/v1.0.0-android/total?style=flat-square&color=10B981&label=Downloads) |
+| iOS | [`v1.0.0`](https://github.com/Parbindersran/NetFlow-Releases/releases/tag/v1.0.0) | ![iOS v1.0.0](https://img.shields.io/github/downloads/Parbindersran/NetFlow-Releases/v1.0.0/total?style=flat-square&color=0EA5E9&label=Downloads) |
+| Android | [`v0.5.4`](https://github.com/Parbindersran/NetFlow-Releases/releases/tag/v0.5.4-android) | ![Android v0.5.4](https://img.shields.io/github/downloads/Parbindersran/NetFlow-Releases/v0.5.4-android/total?style=flat-square&color=64748B&label=Downloads) |
+| iOS | [`v0.5.3`](https://github.com/Parbindersran/NetFlow-Releases/releases/tag/v0.5.3) | ![iOS v0.5.3](https://img.shields.io/github/downloads/Parbindersran/NetFlow-Releases/v0.5.3/total?style=flat-square&color=64748B&label=Downloads) |
+| iOS | [`v0.5.2`](https://github.com/Parbindersran/NetFlow-Releases/releases/tag/v0.5.2) | ![iOS v0.5.2](https://img.shields.io/github/downloads/Parbindersran/NetFlow-Releases/v0.5.2/total?style=flat-square&color=64748B&label=Downloads) |
+
+</details>
 
 #### AltStore / SideStore Source URL (iOS)
 Paste this URL in **AltStore** or **SideStore** (`Sources → +`) to install and get updates:
