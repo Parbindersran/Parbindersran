@@ -1,7 +1,28 @@
 <div align="center">
   <h1>Hi, I'm Parbinder Singh Sran (@Parbindersran)</h1>
   <p>Mobile App Developer (iOS SwiftUI &amp; Android Kotlin) · Focused on clean native utilities &amp; privacy-first on-device tools</p>
+  <p>
+    <a href="https://parbindersran.github.io/Apps/">
+      <img src="https://img.shields.io/badge/All%20Apps%20Hub-Browse%20Portal-0EA5E9?style=for-the-badge" alt="All Apps Hub Portal" />
+    </a>
+    <a href="https://github.com/Parbindersran/Apps">
+      <img src="https://img.shields.io/github/stars/Parbindersran/Apps?style=for-the-badge&color=F59E0B&label=Apps%20Hub" alt="Apps Hub Stars" />
+    </a>
+    <img src="https://img.shields.io/badge/Privacy-100%25%20On--Device-10B981?style=for-the-badge" alt="100% On-Device" />
+  </p>
 </div>
+
+---
+
+### 🏪 All My Apps &amp; Future Releases — [**`Parbindersran/Apps`**](https://github.com/Parbindersran/Apps)
+
+> One central repository &amp; GitHub Pages portal holding **every current and future app** (plus one unified AltStore / SideStore source for all iOS releases).
+
+- **🌐 Web App Directory:** [**parbindersran.github.io/Apps/**](https://parbindersran.github.io/Apps/)
+- **📦 Hub Repository:** [**github.com/Parbindersran/Apps**](https://github.com/Parbindersran/Apps)
+- **⚡ Unified AltStore / SideStore Source URL (All Current + Future iOS Apps):** `https://raw.githubusercontent.com/Parbindersran/Apps/main/apps.json`
+
+---
 
 ---
 
@@ -15,13 +36,13 @@
       <img src="https://raw.githubusercontent.com/Parbindersran/DownMergrPro-Releases/main/assets/app-icon.png" width="76" height="76" alt="DownMergr Pro Icon" />
     </td>
     <td>
-      <strong>DownMergr Pro (iOS / iPadOS <code>v1.0.0</code> &amp; Android Phase 2)</strong><br/>
-      Simultaneous Wi-Fi + Mobile Data Boost merging (with optional <em>I Have Unlimited MB Data</em> skip-prompt toggle), true background media &amp; <code>.m3u8</code> downloading, BitTorrent + Magnet seeding, Shield Content Blocker browser, dedicated 5-style Music &amp; gesture HUD Video Player, Zip/7z/RAR Archive Manager, Wi-Fi File Server, Liquid Glass + OLED Black UI, 8 selectable App Icons (4 Normal + 4 Dark), Dynamic Island, and 100% on-device privacy.<br/><br/>
+      <strong>DownMergr Pro (iOS / iPadOS <code>v1.0.1</code> &amp; Android Phase 2)</strong><br/>
+      Simultaneous Wi-Fi + Mobile Data Boost merging (with optional <em>I Have Unlimited MB Data</em> skip-prompt toggle), true background media &amp; <code>.m3u8</code> downloading, BitTorrent + Magnet seeding, Shield Content Blocker browser, dedicated 5-style Music &amp; gesture HUD Video Player, direct Files/Folders + Zip/Extract, Liquid Glass &amp; comfortable OLED Black UI, 8 selectable App Icons (4 Normal + 4 Dark), Dynamic Island, and 100% on-device privacy.<br/><br/>
       <a href="https://parbindersran.github.io/DownMergrPro-Releases/">
         <img src="https://img.shields.io/github/downloads/Parbindersran/DownMergrPro-Releases/total?style=flat-square&color=06B6D4&label=Total%20Downloads" alt="DownMergr Pro Downloads" />
       </a>
       <a href="https://parbindersran.github.io/DownMergrPro-Releases/">
-        <img src="https://img.shields.io/badge/iOS%20%2F%20iPadOS-v1.0.0-0EA5E9?style=flat-square" alt="iOS v1.0.0" />
+        <img src="https://img.shields.io/badge/iOS%20%2F%20iPadOS-v1.0.1-0EA5E9?style=flat-square" alt="iOS v1.0.1" />
       </a>
       <a href="https://github.com/Parbindersran/DownMergrPro-Releases/stargazers">
         <img src="https://img.shields.io/github/stars/Parbindersran/DownMergrPro-Releases?style=flat-square&color=F59E0B&label=Stars" alt="DownMergr Pro Stars" />
@@ -97,6 +118,6 @@
 ---
 
 ### 🔗 App Pages &amp; Public Repositories
+- [**All Apps Hub (Current + Future Apps)**](https://parbindersran.github.io/Apps/) ([Repo](https://github.com/Parbindersran/Apps)) — Central showcase, unified AltStore/SideStore source, and directory for all current &amp; upcoming releases.
 - [**DownMergr Pro App Page**](https://parbindersran.github.io/DownMergrPro-Releases/) ([Repo](https://github.com/Parbindersran/DownMergrPro-Releases)) — Official portal for iOS/iPadOS `.ipa` &amp; Android `.apk` downloads, AltStore/SideStore source, and community feedback.
 - [**NetFlow App Page**](https://parbindersran.github.io/NetFlow-Releases/) ([Repo](https://github.com/Parbindersran/NetFlow-Releases)) — Official portal for Android `.apk` &amp; iOS `.ipa` downloads, AltStore/SideStore source, and release notes.
-- [**Apps**](https://github.com/Parbindersran/Apps) — Personal app distribution feed.
