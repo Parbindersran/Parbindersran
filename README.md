@@ -36,13 +36,13 @@
       <img src="https://raw.githubusercontent.com/Parbindersran/DownMergrPro-Releases/main/assets/app-icon.png" width="76" height="76" alt="DownMergr Pro Icon" />
     </td>
     <td>
-      <strong>DownMergr Pro (iOS / iPadOS <code>v1.0.1</code> &amp; Android Phase 2)</strong><br/>
+      <strong>DownMergr Pro (iOS / iPadOS <code>v1.0.2</code> &amp; Android Phase 2)</strong><br/>
       Simultaneous Wi-Fi + Mobile Data Boost merging (with optional <em>I Have Unlimited MB Data</em> skip-prompt toggle), true background media &amp; <code>.m3u8</code> downloading, BitTorrent + Magnet seeding, Shield Content Blocker browser, dedicated 5-style Music &amp; gesture HUD Video Player, direct Files/Folders + Zip/Extract, Liquid Glass &amp; comfortable OLED Black UI, 8 selectable App Icons (4 Normal + 4 Dark), Dynamic Island, and 100% on-device privacy.<br/><br/>
       <a href="https://parbindersran.github.io/DownMergrPro-Releases/">
         <img src="https://img.shields.io/github/downloads/Parbindersran/DownMergrPro-Releases/total?style=flat-square&color=06B6D4&label=Total%20Downloads" alt="DownMergr Pro Downloads" />
       </a>
       <a href="https://parbindersran.github.io/DownMergrPro-Releases/">
-        <img src="https://img.shields.io/badge/iOS%20%2F%20iPadOS-v1.0.1-0EA5E9?style=flat-square" alt="iOS v1.0.1" />
+        <img src="https://img.shields.io/badge/iOS%20%2F%20iPadOS-v1.0.2-0EA5E9?style=flat-square" alt="iOS v1.0.2" />
       </a>
       <a href="https://github.com/Parbindersran/DownMergrPro-Releases/stargazers">
         <img src="https://img.shields.io/github/stars/Parbindersran/DownMergrPro-Releases?style=flat-square&color=F59E0B&label=Stars" alt="DownMergr Pro Stars" />
