@@ -8,6 +8,9 @@
     <a href="https://github.com/Parbindersran/Apps">
       <img src="https://img.shields.io/github/stars/Parbindersran/Apps?style=for-the-badge&color=F59E0B&label=Apps%20Hub" alt="Apps Hub Stars" />
     </a>
+    <a href="https://github.com/sponsors/Parbindersran">
+      <img src="https://img.shields.io/badge/Sponsor-%E2%99%A5%20GitHub%20Sponsors-EC4899?style=for-the-badge&logo=githubsponsors&logoColor=white" alt="GitHub Sponsors" />
+    </a>
     <img src="https://img.shields.io/badge/Privacy-100%25%20On--Device-10B981?style=for-the-badge" alt="100% On-Device" />
   </p>
 </div>
@@ -21,6 +24,7 @@
 - **🌐 Web App Directory:** [**parbindersran.github.io/Apps/**](https://parbindersran.github.io/Apps/)
 - **📦 Hub Repository:** [**github.com/Parbindersran/Apps**](https://github.com/Parbindersran/Apps)
 - **⚡ Unified AltStore / SideStore Source URL (All Current + Future iOS Apps):** `https://raw.githubusercontent.com/Parbindersran/Apps/main/apps.json`
+- **♥ Support Free Indie Development ([GitHub Sponsors](https://github.com/sponsors/Parbindersran)):** Back the `$124` Store Publishing Fund (`$25` Google Play + `$99` Apple App Store) with `$2 / $5 / $15` tiers or custom `$1–$500` — opt to **show your name** or **donate anonymously** on the [**Community Supporters Wall**](https://parbindersran.github.io/DownMergrPro-Releases/#sponsor-section).
 
 ---
 
