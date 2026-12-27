@@ -43,13 +43,13 @@
       <img src="https://raw.githubusercontent.com/Parbindersran/DownMergrPro-Releases/main/assets/app-icon.png" width="76" height="76" alt="DownMergr Pro Icon" />
     </td>
     <td>
-      <strong>DownMergr Pro (iOS / iPadOS &amp; Android <code>v2.1.0</code>)</strong><br/>
-      Dual-Route Wi-Fi + Mobile Data Boost merging (8–256 threads), Pro Cinema Video HUD + zero false spinners, buffer-free web video + upgraded BG controls, mutual player exclusivity, instant-start torrents &amp; instant 100% finish, collapsible Home Speeds card, built-in PDF/Image/Doc viewer, duplicate scanner, tap ZIP to browse, dedicated Pop-up button, &amp; System-blended Live Activities.<br/><br/>
+      <strong>DownMergr Pro (iOS / iPadOS <code>v2.2.0</code> &amp; Android <code>v2.1.0</code>)</strong><br/>
+      Dual-Route Wi-Fi + Mobile Data Boost merging (8–256 threads), Spatial Multichannel 3D Audio + custom saveable 10-band EQ &amp; PCM waveform, reliable tap Video HUD + Stop &amp; speed stability fix, pure-Swift stream &amp; link resolver + lossless A/V muxer, instant-start torrents &amp; 100% finish, &amp; System-blended Live Activities.<br/><br/>
       <a href="https://parbindersran.github.io/DownMergrPro-Releases/">
         <img src="https://img.shields.io/github/downloads/Parbindersran/DownMergrPro-Releases/total?style=flat-square&color=06B6D4&label=Total%20Downloads" alt="DownMergr Pro Downloads" />
       </a>
       <a href="https://parbindersran.github.io/DownMergrPro-Releases/">
-        <img src="https://img.shields.io/badge/iOS%20%2F%20iPadOS-v2.1.0-0EA5E9?style=flat-square" alt="iOS v2.1.0" />
+        <img src="https://img.shields.io/badge/iOS%20%2F%20iPadOS-v2.2.0-0EA5E9?style=flat-square" alt="iOS v2.2.0" />
       </a>
       <a href="https://parbindersran.github.io/DownMergrPro-Releases/">
         <img src="https://img.shields.io/badge/Android-v2.1.0-10B981?style=flat-square" alt="Android v2.1.0" />
