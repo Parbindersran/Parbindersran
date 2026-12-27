@@ -43,13 +43,13 @@
       <img src="https://raw.githubusercontent.com/Parbindersran/DownMergrPro-Releases/main/assets/app-icon.png" width="76" height="76" alt="DownMergr Pro Icon" />
     </td>
     <td>
-      <strong>DownMergr Pro (iOS / iPadOS <code>v2.2.2</code> &amp; Android <code>v2.1.0</code>)</strong><br/>
-      Dual-Route Wi-Fi + Mobile Data Boost merging (8–256 threads), Hybrid Paste &amp; Grab bar, Pro Music Tag Editor (<code>.m4a</code>/<code>.mp4</code> embed &amp; <code>.lrc</code>), sideload-safe iCloud Drive backup, frosted Lock Screen blend, easy Browser tabs, CarPlay integration &amp; Spatial Multichannel 3D Audio.<br/><br/>
+      <strong>DownMergr Pro (iOS / iPadOS <code>v2.3.0</code> &amp; Android <code>v2.1.0</code>)</strong><br/>
+      Dual-Route Wi-Fi + Mobile Data Boost merging (8–256 threads), 4 selectable Mini-Player styles &amp; live <code>.lrc</code> ticker, Video Up Next queue &amp; Dual Subtitles, ReplayGain &amp; Smart Playlists, offline PDF/WebArchive save, Tab Groups, Bandwidth Saver &amp; Dark Glass Wi-Fi Transfer Portal.<br/><br/>
       <a href="https://parbindersran.github.io/DownMergrPro-Releases/">
         <img src="https://img.shields.io/github/downloads/Parbindersran/DownMergrPro-Releases/total?style=flat-square&color=06B6D4&label=Total%20Downloads" alt="DownMergr Pro Downloads" />
       </a>
       <a href="https://parbindersran.github.io/DownMergrPro-Releases/">
-        <img src="https://img.shields.io/badge/iOS%20%2F%20iPadOS-v2.2.2-0EA5E9?style=flat-square" alt="iOS v2.2.2" />
+        <img src="https://img.shields.io/badge/iOS%20%2F%20iPadOS-v2.3.0-0EA5E9?style=flat-square" alt="iOS v2.3.0" />
       </a>
       <a href="https://parbindersran.github.io/DownMergrPro-Releases/">
         <img src="https://img.shields.io/badge/Android-v2.1.0-10B981?style=flat-square" alt="Android v2.1.0" />
