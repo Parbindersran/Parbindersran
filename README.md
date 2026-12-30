@@ -137,13 +137,13 @@
       <img src="https://raw.githubusercontent.com/Parbindersran/HiResStreamPlayer-Releases/main/assets/app-icon.png" width="76" height="76" alt="HiRes Stream Player Icon" />
     </td>
     <td>
-      <strong>HiRes Stream Player (iOS &amp; iPadOS <code>v1.5.0</code>)</strong><br/>
+      <strong>HiRes Stream Player (iOS &amp; iPadOS <code>v1.5.1</code>)</strong><br/>
       Lossless audio &amp; 4K video streaming player with live TDLib 1.8.71 login (Phone/OTP/QR/2FA, ~240 countries), Online/Offline toggle, native Files folders, Mini-Player swipes, real PiP, 10 languages, OLED Black + 6 Tab Bar styles, 8 App Icons, Lyrics, Subtitles, EQ/DAC info &amp; Face ID lock. <em>Unofficial Telegram client — not affiliated with Telegram FZ-LLC.</em><br/><br/>
       <a href="https://parbindersran.github.io/HiResStreamPlayer-Releases/">
         <img src="https://img.shields.io/github/downloads/Parbindersran/HiResStreamPlayer-Releases/total?style=flat-square&color=0EA5E9&label=Downloads" alt="HiRes Stream Player Downloads" />
       </a>
       <a href="https://parbindersran.github.io/HiResStreamPlayer-Releases/">
-        <img src="https://img.shields.io/badge/iOS%20%2F%20iPadOS-v1.5.0%20IPA-0EA5E9?style=flat-square" alt="iOS v1.5.0" />
+        <img src="https://img.shields.io/badge/iOS%20%2F%20iPadOS-v1.5.1%20IPA-0EA5E9?style=flat-square" alt="iOS v1.5.1" />
       </a>
       <a href="https://github.com/Parbindersran/HiResStreamPlayer-Releases/stargazers">
         <img src="https://img.shields.io/github/stars/Parbindersran/HiResStreamPlayer-Releases?style=flat-square&color=F59E0B&label=Stars" alt="HiRes Stream Player Stars" />
