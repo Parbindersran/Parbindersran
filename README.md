@@ -127,7 +127,38 @@
 
 ---
 
+### 📱 Featured App — **HiRes Stream Player (iOS &amp; iPadOS)**
+
+> **Lossless FLAC/ALAC/WAV Audio &amp; 4K MP4/MKV Video Streaming Player (Unofficial Telegram Client) with Liquid Glass UI**
+
+<table>
+  <tr>
+    <td width="96" align="center">
+      <img src="https://raw.githubusercontent.com/Parbindersran/HiResStreamPlayer-Releases/main/assets/app-icon.png" width="76" height="76" alt="HiRes Stream Player Icon" />
+    </td>
+    <td>
+      <strong>HiRes Stream Player (iOS &amp; iPadOS <code>v1.0.0</code>)</strong><br/>
+      Lossless audio &amp; 4K video streaming player with Liquid Glass UI, 4 App Themes, Liquid Glass On/Off toggle, 8 App Icons (4 Dark + 4 Simple), scoped search &amp; 9 sort options, per-channel enable/disable, Wi-Fi/Mobile Data Stats (Day/Week/Month/Year), Lyrics, Subtitles, 5-Band EQ/DAC route info &amp; Face ID lock. <em>Unofficial Telegram client — not affiliated with Telegram FZ-LLC.</em><br/><br/>
+      <a href="https://parbindersran.github.io/HiResStreamPlayer-Releases/">
+        <img src="https://img.shields.io/github/downloads/Parbindersran/HiResStreamPlayer-Releases/total?style=flat-square&color=0EA5E9&label=Downloads" alt="HiRes Stream Player Downloads" />
+      </a>
+      <a href="https://parbindersran.github.io/HiResStreamPlayer-Releases/">
+        <img src="https://img.shields.io/badge/iOS%20%2F%20iPadOS-v1.0.0%20IPA-0EA5E9?style=flat-square" alt="iOS v1.0.0" />
+      </a>
+      <a href="https://github.com/Parbindersran/HiResStreamPlayer-Releases/stargazers">
+        <img src="https://img.shields.io/github/stars/Parbindersran/HiResStreamPlayer-Releases?style=flat-square&color=F59E0B&label=Stars" alt="HiRes Stream Player Stars" />
+      </a><br/><br/>
+      <a href="https://parbindersran.github.io/HiResStreamPlayer-Releases/"><strong>🌐 Open App Page &amp; Downloads</strong></a> ·
+      <a href="https://parbindersran.github.io/HiResStreamPlayer-Releases/feedback.html"><strong>💬 Bugs &amp; Ideas</strong></a> ·
+      <a href="https://github.com/Parbindersran/HiResStreamPlayer-Releases/stargazers"><strong>⭐ Star on GitHub</strong></a>
+    </td>
+  </tr>
+</table>
+
+---
+
 ### 🔗 App Pages &amp; Public Repositories
 - [**All Apps Hub (Current + Future Apps)**](https://parbindersran.github.io/Apps/) ([Repo](https://github.com/Parbindersran/Apps)) — Central showcase, unified AltStore/SideStore source, and directory for all current &amp; upcoming releases.
+- [**HiRes Stream Player App Page**](https://parbindersran.github.io/HiResStreamPlayer-Releases/) ([Repo](https://github.com/Parbindersran/HiResStreamPlayer-Releases)) — Official portal for iOS/iPadOS unsigned `.ipa` releases, AltStore/SideStore source, and feedback.
 - [**DownMergr Pro App Page**](https://parbindersran.github.io/DownMergrPro-Releases/) ([Repo](https://github.com/Parbindersran/DownMergrPro-Releases)) — Official portal for iOS/iPadOS `.ipa` &amp; Android `.apk` downloads, AltStore/SideStore source, and community feedback.
 - [**NetFlow App Page**](https://parbindersran.github.io/NetFlow-Releases/) ([Repo](https://github.com/Parbindersran/NetFlow-Releases)) — Official portal for Android `.apk` &amp; iOS `.ipa` downloads, AltStore/SideStore source, and release notes.
