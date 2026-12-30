@@ -43,16 +43,16 @@
       <img src="https://raw.githubusercontent.com/Parbindersran/DownMergrPro-Releases/main/assets/app-icon.png" width="76" height="76" alt="DownMergr Pro Icon" />
     </td>
     <td>
-      <strong>DownMergr Pro (iOS <code>v2.4.1</code> &amp; Android <code>v2.4.0</code>)</strong><br/>
-      Dual-Route Wi-Fi + Mobile Data Boost merging (8–256 threads), iOS 16+ TrollStore &amp; Sideload universal IPA, Native System Files access, Auto-Sleep/Close on Finish, Browser Headers &amp; Link Recovery, Auto Public Trackers, 5s Speed Benchmark, Media Toolbox (.m4a/Trim), Video Chapters + Smart Skip Intro &amp; True Audio Crossfade/Gapless.<br/><br/>
+      <strong>DownMergr Pro (iOS <code>v2.5.8</code> &amp; Android <code>v2.5.0</code>)</strong><br/>
+      Dual-Route Wi-Fi + Mobile Data Boost merging (8–256 threads), iOS 16+ TrollStore &amp; Sideload universal IPA, always-on background YouTube (tab switch, minimize &amp; lock), local Video &amp; Corner Window PiP, constant-memory streaming ZIP/RAR/7z Archive Engine, AES-256 Stealth Vault, Wi-Fi LAN Beam, Media Toolbox &amp; True Audio Crossfade/Gapless.<br/><br/>
       <a href="https://parbindersran.github.io/DownMergrPro-Releases/">
         <img src="https://img.shields.io/github/downloads/Parbindersran/DownMergrPro-Releases/total?style=flat-square&color=06B6D4&label=Total%20Downloads" alt="DownMergr Pro Downloads" />
       </a>
-      <a href="https://parbindersran.github.io/DownMergrPro-Releases/">
-        <img src="https://img.shields.io/badge/iOS%20%2F%20iPadOS-v2.4.1-0EA5E9?style=flat-square" alt="iOS v2.4.1" />
+      <a href="https://github.com/Parbindersran/DownMergrPro-Releases/releases/download/v2.5.8/DownMergrPro-v2.5.8.ipa">
+        <img src="https://img.shields.io/badge/iOS%20%2F%20iPadOS-v2.5.8-0EA5E9?style=flat-square" alt="iOS v2.5.8" />
       </a>
-      <a href="https://parbindersran.github.io/DownMergrPro-Releases/">
-        <img src="https://img.shields.io/badge/Android-v2.4.0-10B981?style=flat-square" alt="Android v2.4.0" />
+      <a href="https://github.com/Parbindersran/DownMergrPro-Releases/releases/download/v2.5.0/DownMergrPro-v2.5.0.apk">
+        <img src="https://img.shields.io/badge/Android-v2.5.0-10B981?style=flat-square" alt="Android v2.5.0" />
       </a>
       <a href="https://github.com/Parbindersran/DownMergrPro-Releases/stargazers">
         <img src="https://img.shields.io/github/stars/Parbindersran/DownMergrPro-Releases?style=flat-square&color=F59E0B&label=Stars" alt="DownMergr Pro Stars" />
@@ -142,7 +142,7 @@
       <a href="https://parbindersran.github.io/HiResStreamPlayer-Releases/">
         <img src="https://img.shields.io/github/downloads/Parbindersran/HiResStreamPlayer-Releases/total?style=flat-square&color=0EA5E9&label=Downloads" alt="HiRes Stream Player Downloads" />
       </a>
-      <a href="https://parbindersran.github.io/HiResStreamPlayer-Releases/">
+      <a href="https://github.com/Parbindersran/HiResStreamPlayer-Releases/releases/download/v1.5.1/HiResStreamPlayer-v1.5.1.ipa">
         <img src="https://img.shields.io/badge/iOS%20%2F%20iPadOS-v1.5.1%20IPA-0EA5E9?style=flat-square" alt="iOS v1.5.1" />
       </a>
       <a href="https://github.com/Parbindersran/HiResStreamPlayer-Releases/stargazers">
